@@ -1,6 +1,25 @@
-@SmartRetailPlatform_HostAddress = http://localhost:5136
+@host = http://localhost:5136
 
-GET {{SmartRetailPlatform_HostAddress}}/weatherforecast/
-Accept: application/json
+### Get All Products
+GET {{host}}/api/products 
+Accept: application/json 
 
-###
+### Get Order Details
+GET {{host}}/api/order/1
+Accept: application/json 
+
+### Create New order
+POST {{host}}/api/order 
+Content-Type: application/json 
+
+{
+  "customerId": 2,
+  "items": [
+    {
+      "productId": 2,
+      "quantity": 3,
+      "unitPrice": 120
+      
+    }
+  ]
+}

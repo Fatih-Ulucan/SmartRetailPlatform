@@ -1,5 +1,36 @@
-﻿bin/
+﻿# .NET
+bin/
 obj/
-.vs/
-.idea/
+packages/
 *.user
+*.suo
+
+# JetBrains Rider
+.idea/
+*.iml
+_ReSharper.Caches/
+
+# Visual Studio
+.vs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# HTTP Client
+http-client.private.env.json
